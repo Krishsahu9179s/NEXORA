@@ -1,0 +1,199 @@
+/* src/components/Navbar/Navbar.css */
+.navbar{
+    position:fixed;
+    top:18px;
+    left:0;
+    width:100%;
+    z-index:9999;
+
+    display:flex;
+    justify-content:center;
+
+    pointer-events:none;
+}
+
+.navbar-container{
+
+    width:min(1180px,92%);
+
+    height:72px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 28px;
+
+    background:rgba(12,16,24,.55);
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:999px;
+
+    box-shadow:
+    0 12px 40px rgba(0,0,0,.35),
+    inset 0 1px rgba(255,255,255,.06);
+
+    pointer-events:auto;
+
+    transition:.35s ease;
+}
+
+.navbar-container:hover{
+
+border-color:rgba(110,168,255,.30);
+
+box-shadow:
+0 18px 55px rgba(0,0,0,.45),
+0 0 20px rgba(110,168,255,.18);
+
+}
+
+.brand-logo{
+
+font-size:26px;
+
+font-weight:800;
+
+letter-spacing:7px;
+
+color:white;
+
+user-select:none;
+
+}
+
+.navbar-links{
+
+display:flex;
+
+align-items:center;
+
+gap:40px;
+
+list-style:none;
+
+}
+
+.navbar-links li{
+
+list-style:none;
+
+}
+
+.navbar-links a{
+
+position:relative;
+
+font-size:15px;
+
+font-weight:500;
+
+color:#c7ced8;
+
+transition:.3s;
+
+}
+
+.navbar-links a:hover{
+
+color:white;
+
+}
+
+.navbar-links a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:-7px;
+
+width:0;
+
+height:2px;
+
+background:#6ea8ff;
+
+border-radius:20px;
+
+transition:.35s;
+
+}
+
+.navbar-links a:hover::after{
+
+width:100%;
+
+}
+
+.nav-btn-primary{
+
+padding:13px 26px;
+
+border:none;
+
+border-radius:999px;
+
+background:rgba(255,255,255,.08);
+
+color:white;
+
+font-weight:600;
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.35s;
+
+}
+
+.nav-btn-primary:hover{
+
+background:#6ea8ff;
+
+transform:translateY(-2px);
+
+box-shadow:0 0 24px rgba(110,168,255,.35);
+
+}
+
+@media(max-width:900px){
+
+.navbar-links{
+
+display:none;
+
+}
+
+.navbar-container{
+
+height:66px;
+
+padding:0 18px;
+
+}
+
+.brand-logo{
+
+font-size:22px;
+
+letter-spacing:4px;
+
+}
+
+.nav-btn-primary{
+
+padding:11px 20px;
+
+}
+
+}

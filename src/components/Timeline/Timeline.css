@@ -1,0 +1,163 @@
+/* src/components/Timeline/Timeline.css */
+.timeline-section {
+  padding: 160px 40px;
+  background: #050505;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.timeline-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline-header {
+  text-align: center;
+  margin-bottom: 140px;
+}
+
+.timeline-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  background: linear-gradient(to bottom, #ffffff 0%, #888888 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.timeline-subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.timeline-wrapper {
+  position: relative;
+  padding: 40px 0;
+}
+
+/* Central Vertical Line */
+.timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, 
+    transparent, 
+    rgba(255, 255, 255, 0.2), 
+    rgba(255, 255, 255, 0.2), 
+    transparent
+  );
+}
+
+.timeline-item {
+  position: relative;
+  width: 50%;
+  margin-bottom: 100px;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 60px;
+}
+
+.timeline-item.right {
+  justify-content: flex-start;
+  padding-left: 60px;
+}
+
+/* The Glass Node */
+.timeline-node {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+  z-index: 10;
+}
+
+.timeline-node-year {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+  white-space: nowrap;
+}
+
+/* Glass Cards */
+.timeline-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 40px;
+  border-radius: 30px;
+  max-width: 400px;
+  transition: border 0.3s ease;
+}
+
+.timeline-card:hover {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.timeline-card-title {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.timeline-card-desc {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.timeline-card-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 30px;
+  background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.05), transparent 70%);
+  pointer-events: none;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .timeline-line {
+    left: 30px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    justify-content: flex-start;
+    padding-left: 60px;
+  }
+
+  .timeline-item.right {
+    padding-left: 60px;
+  }
+
+  .timeline-node {
+    left: 30px;
+  }
+
+  .timeline-node-year {
+    left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .timeline-section {
+    padding: 100px 20px;
+  }
+  
+  .timeline-card {
+    max-width: 280px;
+  }
+}

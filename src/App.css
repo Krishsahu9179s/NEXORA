@@ -1,0 +1,125 @@
+/* ===================================
+            APP LAYOUT
+=================================== */
+
+.app{
+
+    position:relative;
+
+    width:100%;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    background:#000;
+
+}
+
+/* ===================================
+            MAIN
+=================================== */
+
+main{
+
+    position:relative;
+
+    width:100%;
+
+    z-index:2;
+
+}
+
+/* ===================================
+        GLOBAL SECTION
+=================================== */
+
+main section{
+
+    position:relative;
+
+    width:100%;
+
+}
+
+/* ===================================
+        GLOBAL CONTAINER
+=================================== */
+
+.container{
+
+    width:min(1280px,92vw);
+
+    margin:0 auto;
+
+}
+
+/* ===================================
+        SPACING HELPERS
+=================================== */
+
+.section-padding{
+
+    padding:100px 0;
+
+}
+
+.section-padding-sm{
+
+    padding:70px 0;
+
+}
+
+/* ===================================
+        COMMON TITLES
+=================================== */
+
+.section-title{
+
+    color:#fff;
+
+    font-size:clamp(3rem,7vw,6rem);
+
+    line-height:.95;
+
+    font-weight:800;
+
+    letter-spacing:-2px;
+
+}
+
+.section-description{
+
+    margin-top:24px;
+
+    color:#9da6b4;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* ===================================
+        PERFORMANCE
+=================================== */
+
+img,
+video,
+canvas{
+
+    display:block;
+
+}
+
+canvas{
+
+    pointer-events:none;
+
+}
+
+button{
+
+    cursor:pointer;
+
+}

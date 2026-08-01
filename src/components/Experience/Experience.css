@@ -1,0 +1,471 @@
+/* ===================================
+        NEX EXPERIENCE
+=================================== */
+
+.nex-exp-section{
+
+    position:relative;
+
+    width:100%;
+
+    padding:90px 7vw;
+
+    background:transparent;
+
+}
+
+.nex-exp-header{
+
+    max-width:900px;
+
+    margin:0 auto 80px;
+
+    text-align:center;
+
+}
+
+.nex-exp-header span{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:10px 24px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    color:#cfd5df;
+
+    font-size:13px;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+}
+
+.nex-exp-header h2{
+
+    margin-top:28px;
+
+    color:#fff;
+
+    font-size:clamp(4rem,8vw,6.5rem);
+
+    line-height:.92;
+
+    font-weight:800;
+
+    letter-spacing:-3px;
+
+}
+
+.nex-exp-header p{
+
+    max-width:700px;
+
+    margin:24px auto 0;
+
+    color:#9ca6b4;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+        TIMELINE
+========================== */
+
+.nex-exp-timeline{
+
+    position:relative;
+
+    max-width:900px;
+
+    margin:0 auto;
+
+    padding-left:70px;
+
+}
+
+.nex-exp-timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:18px;
+
+    top:0;
+
+    bottom:0;
+
+    width:2px;
+
+    background:linear-gradient(
+
+        to bottom,
+
+        rgba(255,255,255,.30),
+
+        rgba(255,255,255,.05)
+
+    );
+
+}
+/* ==========================
+        ITEMS
+========================== */
+
+.nex-exp-item{
+
+    position:relative;
+
+    margin-bottom:70px;
+
+}
+
+.nex-exp-node{
+
+    position:absolute;
+
+    left:-61px;
+
+    top:30px;
+
+    width:20px;
+
+    height:20px;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    box-shadow:
+
+        0 0 25px rgba(255,255,255,.45);
+
+    z-index:5;
+
+}
+
+.nex-exp-year{
+
+    position:absolute;
+
+    top:-34px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:#8fb7ff;
+
+    font-size:13px;
+
+    letter-spacing:2px;
+
+    white-space:nowrap;
+
+}
+
+/* ==========================
+        GLASS CARD
+========================== */
+
+.nex-exp-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:38px;
+
+    border-radius:28px;
+
+    background:
+
+    linear-gradient(
+
+        180deg,
+
+        rgba(255,255,255,.045),
+
+        rgba(255,255,255,.015)
+
+    );
+
+    border:1px solid rgba(255,255,255,.06);
+
+    backdrop-filter:blur(24px);
+
+    transition:.4s ease;
+
+}
+
+.nex-exp-card h3{
+
+    color:#fff;
+
+    font-size:32px;
+
+    margin-bottom:16px;
+
+    font-weight:700;
+
+}
+
+.nex-exp-card p{
+
+    color:#9ca6b4;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+.nex-exp-glow{
+
+    position:absolute;
+
+    left:50%;
+
+    top:50%;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    transform:translate(-50%,-50%);
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(255,255,255,.06),
+
+        transparent 72%
+
+    );
+
+    filter:blur(45px);
+
+    pointer-events:none;
+
+    opacity:.8;
+
+}
+/* ===================================
+        PREMIUM HOVER
+=================================== */
+
+.nex-exp-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-130%;
+
+    left:-70%;
+
+    width:90%;
+
+    height:320%;
+
+    background:linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.08),
+
+        transparent
+
+    );
+
+    transform:rotate(24deg);
+
+    transition:1.1s;
+
+    pointer-events:none;
+
+}
+
+.nex-exp-card:hover::before{
+
+    left:165%;
+
+}
+
+.nex-exp-card:hover{
+
+    transform:
+    translateY(-8px)
+    scale(1.02);
+
+    border-color:rgba(255,255,255,.12);
+
+    box-shadow:
+
+        0 20px 55px rgba(0,0,0,.35),
+
+        0 0 25px rgba(255,255,255,.04);
+
+}
+
+.nex-exp-item:hover .nex-exp-node{
+
+    transform:scale(1.25);
+
+    box-shadow:
+
+        0 0 35px rgba(255,255,255,.7);
+
+}
+
+.nex-exp-node{
+
+    transition:.35s ease;
+
+}
+
+.nex-exp-glow{
+
+    animation:nexExpGlow 8s ease-in-out infinite;
+
+}
+
+@keyframes nexExpGlow{
+
+    0%{
+
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+
+    }
+
+    50%{
+
+        transform:
+        translate(-50%,-50%)
+        scale(1.15);
+
+    }
+
+    100%{
+
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+
+    }
+
+}
+
+/* ===================================
+        RESPONSIVE
+=================================== */
+
+@media (max-width:900px){
+
+    .nex-exp-timeline{
+
+        padding-left:45px;
+
+    }
+
+    .nex-exp-timeline::before{
+
+        left:10px;
+
+    }
+
+    .nex-exp-node{
+
+        left:-36px;
+
+    }
+
+    .nex-exp-card{
+
+        padding:30px;
+
+    }
+
+}
+
+@media (max-width:650px){
+
+    .nex-exp-section{
+
+        padding:70px 24px;
+
+    }
+
+    .nex-exp-header h2{
+
+        font-size:50px;
+
+    }
+
+    .nex-exp-header p{
+
+        font-size:16px;
+
+    }
+
+    .nex-exp-timeline{
+
+        padding-left:32px;
+
+    }
+
+    .nex-exp-node{
+
+        left:-28px;
+
+        width:14px;
+
+        height:14px;
+
+    }
+
+    .nex-exp-card{
+
+        padding:24px;
+
+        border-radius:22px;
+
+    }
+
+    .nex-exp-card h3{
+
+        font-size:24px;
+
+    }
+
+    .nex-exp-card p{
+
+        font-size:15px;
+
+    }
+
+}

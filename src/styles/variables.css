@@ -1,0 +1,45 @@
+/* src/styles/variables.css */
+:root{
+  /* Background */
+  --bg:#05070d;
+  --surface:#0d1118;
+  --surface-2:#121823;
+
+  /* Glass */
+  --glass:rgba(255,255,255,.06);
+  --glass-strong:rgba(255,255,255,.10);
+
+  /* Border */
+  --border:rgba(255,255,255,.12);
+
+  /* Text */
+  --text:#ffffff;
+  --text-secondary:#9ea6b5;
+
+  /* Accent */
+  --primary:#6ea8ff;
+  --secondary:#8b5cf6;
+  --cyan:#35d4ff;
+
+  /* Glow */
+  --glow-blue:0 0 80px rgba(70,150,255,.30);
+  --glow-purple:0 0 90px rgba(139,92,246,.25);
+
+  /* Radius */
+  --radius:28px;
+
+  /* Blur */
+  --blur:22px;
+
+  /* Shadow */
+  --shadow:
+      0 20px 60px rgba(0,0,0,.45);
+
+  /* Transition */
+  --transition:.35s ease;
+
+  /* Layout */
+  --container:1280px;
+
+  --section-space:140px;
+}

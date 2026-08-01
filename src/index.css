@@ -1,0 +1,124 @@
+/* ===================================
+            GOOGLE FONT
+=================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+/* ===================================
+            RESET
+=================================== */
+
+*,
+*::before,
+*::after{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Inter",sans-serif;
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+
+}
+
+/* ===================================
+            ROOT
+=================================== */
+
+#root{
+
+    width:100%;
+    min-height:100vh;
+    overflow:hidden;
+    position:relative;
+
+}
+
+/* ===================================
+            ELEMENTS
+=================================== */
+
+img{
+
+    display:block;
+    max-width:100%;
+
+}
+
+button{
+
+    font-family:inherit;
+
+}
+
+input,
+textarea,
+button{
+
+    outline:none;
+
+}
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/* ===================================
+        SCROLLBAR
+=================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#050505;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2a2a2a;
+    border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#444;
+
+}
+
+::selection{
+
+    background:rgba(255,255,255,.18);
+    color:#fff;
+
+}

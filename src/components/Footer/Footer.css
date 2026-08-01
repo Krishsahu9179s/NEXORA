@@ -1,0 +1,1670 @@
+/* ==========================================================
+                        NEXORA FOOTER
+========================================================== */
+
+.nex-footer{
+
+    position:relative;
+
+    width:100%;
+
+    overflow:hidden;
+
+    background:#000;
+
+    color:#fff;
+
+}
+
+/* Divider */
+
+.nex-footer-divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.12),
+        rgba(255,255,255,.22),
+        rgba(255,255,255,.12),
+        transparent
+    );
+
+}
+
+/* Container */
+
+.nex-footer-container{
+
+    width:min(1320px,92%);
+
+    margin:auto;
+
+    padding:110px 0 60px;
+
+}
+
+/* Top */
+
+.nex-footer-top{
+
+    display:grid;
+
+    grid-template-columns:1.4fr .8fr;
+
+    gap:140px;
+
+    align-items:flex-start;
+
+}
+
+/* Brand */
+
+.nex-footer-brand{
+
+    position:relative;
+
+    max-width:650px;
+
+    isolation:isolate;
+
+}
+
+
+.nex-footer-brand:hover::before{
+
+    opacity:1;
+
+}
+
+.nex-footer-tag{
+
+    display:inline-block;
+
+    color:#7dafff;
+
+    font-size:.88rem;
+
+    letter-spacing:6px;
+
+    text-transform:uppercase;
+
+    margin-bottom:22px;
+
+}
+
+.nex-footer-logo{
+
+    font-size:5rem;
+
+    font-weight:900;
+
+    line-height:1;
+
+    letter-spacing:-3px;
+
+    margin-bottom:28px;
+
+}
+.nex-footer-logo{
+
+    position: relative;
+
+    display: inline-block;
+
+    color: #fff;
+
+    overflow: hidden;
+
+}
+.nex-footer-logo::after{
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        110deg,
+        transparent 20%,
+        rgba(255,255,255,.75) 50%,
+        transparent 80%
+    );
+
+    transform: translateX(-140%) skewX(-18deg);
+
+    pointer-events: none;
+
+}
+
+.nex-footer-logo:hover::after{
+
+    animation:nexLogoShine 1.2s ease;
+
+}
+
+@keyframes nexLogoShine{
+
+    from{
+
+        transform: translateX(-140%) skewX(-18deg);
+
+    }
+
+    to{
+
+        transform: translateX(140%) skewX(-18deg);
+
+    }
+
+}
+
+
+.nex-footer-credit{
+
+    position:relative;
+
+    display:inline-block;
+
+    font-size:2.2rem;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    margin-bottom:28px;
+
+    transition:all .35s ease;
+
+}
+.nex-footer-credit::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-10px;
+
+    width:0;
+
+    height:2px;
+
+    border-radius:999px;
+
+    background:linear-gradient(
+        90deg,
+        #6ea8ff,
+        #ffffff
+    );
+
+    transition:width .45s ease;
+
+}
+
+.nex-footer-credit:hover{
+
+    letter-spacing:.4px;
+
+    color:#fff;
+
+}
+
+.nex-footer-credit:hover::after{
+
+    width:100%;
+
+}
+
+.nex-footer-credit br{
+
+    display:block;
+
+}
+
+.nex-footer-brand p{
+
+    color:#8c8c8c;
+
+    font-size:1.22rem;
+
+    line-height:2;
+
+}
+
+/* Contact */
+
+.nex-footer-contact h4{
+
+    font-size:1.55rem;
+
+    margin-bottom:34px;
+
+}
+
+.nex-footer-contact{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+.nex-footer-contact a{
+
+    color:#9a9a9a;
+
+    text-decoration:none;
+
+    font-size:1.08rem;
+
+    transition:.35s;
+
+}
+
+.nex-footer-contact a:hover{
+
+    color:#fff;
+
+    transform:translateX(8px);
+
+}
+/* ==========================================================
+                    FOOTER BOTTOM
+========================================================== */
+
+.nex-footer-bottom{
+
+    margin-top:90px;
+
+    padding-top:45px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:40px;
+
+}
+
+.nex-footer-copy{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.nex-footer-copy p{
+
+    color:#ffffff;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+}
+
+.nex-footer-copy span{
+
+    color:#8d8d8d;
+
+    font-size:.95rem;
+
+    letter-spacing:.5px;
+
+}
+
+/* ==========================================================
+                    ACTION BUTTONS
+========================================================== */
+
+.nex-footer-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.nex-support-btn,
+.nex-top-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:16px 30px;
+
+    border-radius:999px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.04);
+
+    backdrop-filter:blur(24px);
+
+    color:white;
+
+    font-size:.98rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+.nex-support-btn{
+
+    background:linear-gradient(
+
+        180deg,
+
+        rgba(255,255,255,.08),
+
+        rgba(255,255,255,.03)
+
+    );
+
+}
+
+.nex-support-btn::before,
+.nex-top-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-120%;
+
+    top:0;
+
+    width:80%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.18),
+
+        transparent
+
+    );
+
+    transform:skewX(-25deg);
+
+    transition:1s;
+
+}
+
+.nex-support-btn:hover::before,
+.nex-top-btn:hover::before{
+
+    left:140%;
+
+}
+
+.nex-support-btn:hover,
+.nex-top-btn:hover{
+
+    transform:translateY(-5px);
+
+    border-color:rgba(255,255,255,.18);
+
+    box-shadow:
+
+    0 20px 45px rgba(255,255,255,.08);
+
+}
+
+.nex-support-btn{
+
+    color:#fff;
+
+}
+
+.nex-top-btn{
+
+    color:#d6d6d6;
+
+}
+/* ==========================================================
+                    PREMIUM DETAILS
+========================================================== */
+
+/* Background Glow */
+
+.nex-footer::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-250px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:900px;
+
+    height:900px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(120,170,255,.07),
+
+        transparent 70%
+
+    );
+
+    filter:blur(90px);
+
+    pointer-events:none;
+
+}
+
+/* Logo */
+
+.nex-footer-logo{
+
+    background:
+
+    linear-gradient(
+
+        180deg,
+
+        #ffffff,
+
+        #cfd6df
+
+    );
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    transition:.5s;
+
+}
+
+.nex-footer-logo:hover{
+
+    transform:translateY(-3px);
+
+    filter:drop-shadow(0 0 18px rgba(255,255,255,.18));
+
+}
+
+/* Credit */
+
+.nex-footer-credit{
+
+    transition:.45s;
+
+}
+
+.nex-footer-brand:hover .nex-footer-credit{
+
+    transform:none;
+
+}
+
+/* Description */
+
+.nex-footer-brand p{
+
+    max-width:560px;
+
+}
+
+/* Contact Links */
+
+.nex-footer-contact a{
+
+    position:relative;
+
+    width:max-content;
+
+}
+
+.nex-footer-contact a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:1px;
+
+    background:#fff;
+
+    transition:.35s;
+
+}
+
+.nex-footer-contact a:hover::after{
+
+    width:100%;
+
+}
+
+/* Divider Animation */
+
+.nex-footer-divider{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.nex-footer-divider::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-40%;
+
+    width:40%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.35),
+
+        transparent
+
+    );
+
+    animation:nexDivider 6s linear infinite;
+
+}
+
+@keyframes nexDivider{
+
+    from{
+
+        left:-40%;
+
+    }
+
+    to{
+
+        left:140%;
+
+    }
+
+}
+/* ==========================================================
+                    SUPPORT MODAL
+========================================================== */
+
+.nex-support-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.72);
+
+    backdrop-filter:blur(22px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    z-index:999999;
+
+    animation:nexOverlay .35s ease;
+
+}
+
+@keyframes nexOverlay{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+.nex-support-modal{
+
+    position:relative;
+
+    width:min(540px,92vw);
+    max-height:85vh;
+
+    border-radius:36px;
+
+    padding:24px 28px;
+    display:flex;
+    flex-direction:column;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+    scrollbar-gutter:stable;
+    overscroll-behavior:contain;
+
+    background:
+
+    linear-gradient(
+
+        180deg,
+
+        rgba(255,255,255,.08),
+
+        rgba(255,255,255,.025)
+
+    );
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(40px);
+
+    box-shadow:
+
+    0 40px 100px rgba(0,0,0,.55);
+
+    animation:nexModal .45s cubic-bezier(.22,1,.36,1);
+
+}
+
+@keyframes nexModal{
+
+from{
+
+opacity:0;
+
+transform:
+
+translateY(30px)
+
+scale(.94);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+
+translateY(0)
+
+scale(1);
+
+}
+
+}
+
+/* Floating Glow */
+
+.nex-support-modal::before{
+
+content:"";
+
+position:absolute;
+
+left:50%;
+
+top:-260px;
+
+transform:translateX(-50%);
+
+width:620px;
+
+height:620px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(
+
+circle,
+
+rgba(110,170,255,.10),
+
+transparent 70%
+
+);
+
+filter:blur(70px);
+
+pointer-events:none;
+
+}
+
+/* Close */
+
+.nex-support-close{
+
+position:absolute;
+z-index:1000;
+
+top:20px;
+
+right:20px;
+
+width:46px;
+
+height:46px;
+
+border-radius:50%;
+
+border:none;
+
+cursor:pointer;
+
+background:rgba(255,255,255,.06);
+
+border:1px solid rgba(255,255,255,.08);
+
+color:white;
+
+font-size:20px;
+
+transition:.35s;
+
+}
+
+.nex-support-close:hover{
+
+transform:
+
+rotate(90deg)
+
+scale(1.08);
+
+background:rgba(255,255,255,.12);
+
+}
+
+/* Header */
+
+.nex-support-header{
+
+text-align:center;
+
+margin-bottom:20px;
+
+position:relative;
+
+z-index:2;
+
+}
+
+.nex-coffee{
+
+font-size:52px;
+
+margin-bottom:8px;
+
+animation:nexCoffee 3s ease-in-out infinite;
+
+}
+
+@keyframes nexCoffee{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+.nex-support-header h2{
+
+font-size:2.2rem;
+
+font-weight:800;
+
+margin-bottom:12px;
+
+letter-spacing:-1px;
+
+}
+
+.nex-support-header p{
+
+color:#b6bcc8;
+
+font-size:1.05rem;
+
+}
+/* ==========================================================
+                    COFFEE CARDS
+========================================================== */
+
+.nex-support-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-bottom:34px;
+
+}
+
+.nex-support-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:4px;
+
+    height:95px;
+
+    border-radius:24px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:
+
+    linear-gradient(
+
+        180deg,
+
+        rgba(255,255,255,.06),
+
+        rgba(255,255,255,.02)
+
+    );
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+}
+
+.nex-support-card span{
+
+    font-size:26px;
+
+    transition:.35s;
+
+}
+
+.nex-support-card strong{
+
+    color:#fff;
+
+    font-size:1.1rem;
+
+}
+
+.nex-support-card small{
+
+    color:#9fa5b1;
+
+    font-size:.75rem;
+
+    letter-spacing:.5px;
+
+}
+
+.nex-support-card:hover{
+
+    transform:
+
+    translateY(-8px)
+
+    scale(1.03);
+
+    border-color:rgba(120,170,255,.45);
+
+    box-shadow:
+
+    0 20px 50px rgba(80,140,255,.18);
+
+}
+
+.nex-support-card:hover span{
+
+    transform:rotate(-12deg) scale(1.15);
+
+}
+
+.nex-support-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        transparent,
+
+        rgba(255,255,255,.12),
+
+        transparent
+
+    );
+
+    transform:translateX(-120%);
+
+    transition:.9s;
+
+}
+
+.nex-support-card:hover::before{
+
+    transform:translateX(150%);
+
+}
+
+/* Legend */
+
+.nex-support-legend{
+
+    grid-column:span 2;
+
+}
+
+/* ==========================================================
+                    CUSTOM INPUT
+========================================================== */
+
+.nex-support-custom{
+
+    margin:14px 0 18px;
+
+}
+
+.nex-support-custom label{
+
+    display:block;
+
+    margin-bottom:12px;
+
+    color:#fff;
+
+    font-weight:600;
+
+}
+
+.nex-support-custom input{
+
+    width:100%;
+
+    padding:12px 16px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.05);
+
+    color:#fff;
+
+    font-size:17px;
+
+    outline:none;
+
+    transition:.35s;
+
+}
+
+.nex-support-custom input:focus{
+
+    border-color:#79a9ff;
+
+    box-shadow:
+
+    0 0 25px rgba(121,169,255,.20);
+
+}
+
+/* ==========================================================
+                    MESSAGE
+========================================================== */
+
+.nex-support-text{
+
+    text-align:center;
+
+    margin:12px 0 18px;
+
+}
+
+.nex-support-text h3{
+
+    font-size:30px;
+
+    margin-bottom:12px;
+
+}
+
+.nex-support-text p{
+
+    color:#fff;
+
+    font-size:1rem;
+
+    line-height:1.8;
+
+}
+
+.nex-support-text strong{
+
+    color:#7db3ff;
+
+}
+
+.nex-support-text span{
+
+    display:block;
+
+    margin-top:16px;
+
+    color:#9ca3af;
+
+    font-size:.95rem;
+
+}
+
+/* ==========================================================
+                    BUTTONS
+========================================================== */
+
+.nex-support-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+}
+
+.nex-pay-btn{
+
+    height:48px;
+
+    border:none;
+
+    border-radius:999px;
+
+    background:#fff;
+
+    color:#000;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.nex-pay-btn:hover{
+
+    transform:
+
+    translateY(-4px);
+
+}
+
+.nex-copy-btn{
+
+    height:48px;
+
+    border-radius:999px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.05);
+
+    color:#fff;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.nex-copy-btn:hover{
+
+    background:rgba(255,255,255,.09);
+
+    transform:translateY(-3px);
+
+}
+
+.nex-support-upi{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    color:#7dafff;
+
+    font-size:.95rem;
+
+    letter-spacing:1px;
+
+}
+/* ==========================================================
+                FINAL PREMIUM POLISH
+========================================================== */
+
+/* Active Card */
+
+.nex-support-card.active{
+
+    border:1px solid rgba(120,170,255,.7);
+
+    background:
+
+    linear-gradient(
+
+        180deg,
+
+        rgba(120,170,255,.18),
+
+        rgba(255,255,255,.05)
+
+    );
+
+    box-shadow:
+
+    0 0 35px rgba(120,170,255,.22);
+
+    transform:translateY(-6px);
+
+}
+
+.nex-support-card.active::after{
+
+    content:"✓";
+
+    position:absolute;
+
+    top:16px;
+
+    right:16px;
+
+    width:28px;
+
+    height:28px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#79a9ff;
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:700;
+
+}
+
+/* Floating Coffee */
+
+.nex-coffee{
+
+    filter:
+
+    drop-shadow(0 0 22px rgba(255,255,255,.18));
+
+}
+
+/* Steam */
+
+.nex-coffee::before,
+
+.nex-coffee::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:5px;
+
+    height:26px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.25);
+
+    filter:blur(2px);
+
+    animation:nexSteam 2.5s infinite ease-in-out;
+
+}
+
+.nex-coffee::before{
+
+    left:48%;
+
+    top:-10px;
+
+}
+
+.nex-coffee::after{
+
+    left:58%;
+
+    top:-6px;
+
+    animation-delay:.8s;
+
+}
+
+@keyframes nexSteam{
+
+0%{
+
+opacity:0;
+
+transform:
+
+translateY(10px);
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:0;
+
+transform:
+
+translateY(-18px);
+
+}
+
+}
+
+/* Copy Button */
+
+.nex-copy-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.nex-copy-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-120%;
+
+    top:0;
+
+    width:80%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.16),
+
+        transparent
+
+    );
+
+    transition:1s;
+
+}
+
+.nex-copy-btn:hover::before{
+
+    left:150%;
+
+}
+
+/* Pay Button */
+
+.nex-pay-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.nex-pay-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-100%;
+
+    top:0;
+
+    width:70%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.4),
+
+        transparent
+
+    );
+
+    transition:1s;
+
+}
+
+.nex-pay-btn:hover::before{
+
+    left:150%;
+
+}
+
+/* Modal Border Glow */
+
+.nex-support-modal::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:36px;
+
+padding:1px;
+
+background:
+
+linear-gradient(
+
+135deg,
+
+rgba(255,255,255,.12),
+
+transparent,
+
+rgba(120,170,255,.18)
+
+);
+
+-webkit-mask:
+
+linear-gradient(#000 0 0) content-box,
+
+linear-gradient(#000 0 0);
+
+-webkit-mask-composite:xor;
+
+pointer-events:none;
+
+}
+
+/* Mobile */
+
+@media(max-width:700px){
+
+.nex-footer-top{
+
+grid-template-columns:1fr;
+
+gap:70px;
+
+}
+
+.nex-footer-bottom{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:30px;
+
+}
+
+.nex-footer-actions{
+
+width:100%;
+
+flex-direction:column;
+
+}
+
+.nex-support-btn,
+
+.nex-top-btn{
+
+width:100%;
+
+}
+
+.nex-support-modal{
+
+padding:32px 22px;
+
+}
+
+.nex-support-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.nex-support-legend{
+
+grid-column:auto;
+
+}
+
+.nex-footer-logo{
+
+font-size:3.4rem;
+
+}
+
+.nex-footer-credit{
+
+font-size:2rem;
+
+}
+
+}
+/* ==========================================================
+                MODAL SCROLL FIX
+========================================================== */
+
+.nex-support-modal{
+
+    overflow-x:hidden !important;
+
+}
+
+.nex-support-grid{
+
+    width:100%;
+
+}
+
+.nex-support-card{
+
+    width:100%;
+
+    min-width:0;
+
+}
+
+.nex-support-custom input,
+.nex-pay-btn,
+.nex-copy-btn{
+
+    width:100%;
+
+    box-sizing:border-box;
+
+}
+
+.nex-support-modal::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+.nex-support-modal::-webkit-scrollbar:horizontal{
+
+    height:0 !important;
+
+    display:none;
+
+}
+
+.nex-support-modal::-webkit-scrollbar-thumb{
+
+    background:rgba(255,255,255,.18);
+
+    border-radius:999px;
+
+}
+
+.nex-support-modal::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+.nex-support-modal::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+.nex-support-modal::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.nex-support-modal::-webkit-scrollbar-thumb{
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:999px;
+
+}
+
+.nex-support-modal::-webkit-scrollbar-corner{
+
+    background:transparent;
+
+}

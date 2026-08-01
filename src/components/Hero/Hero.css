@@ -1,0 +1,962 @@
+/* ===================================================
+   HERO V2
+   PART 1
+   Layout + Background
+=================================================== */
+
+.hero-wrapper{
+
+position:relative;
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+padding:120px 6vw 50px;
+
+background:transparent;
+
+isolation:isolate;
+
+}
+
+/* ---------- Background Layers ---------- */
+
+
+
+/* Noise */
+
+
+
+/* ---------- Atmosphere ---------- */
+
+.hero-background-effects{
+
+position:absolute;
+
+inset:0;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+/* Ambient */
+
+.ambient-glow{
+
+position:absolute;
+
+left:50%;
+
+top:42%;
+
+transform:translate(-50%,-50%);
+
+width:950px;
+
+height:950px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(circle,
+
+rgba(255,255,255,.025),
+
+rgba(160,180,255,.018),
+
+transparent 72%);
+
+filter:blur(140px);
+
+animation:ambientFloat 14s ease-in-out infinite;
+
+}
+
+/* Frosted Glass */
+
+.liquid-glass-panel{
+
+position:absolute;
+
+left:50%;
+
+top:55%;
+
+transform:translate(-50%,-50%);
+
+width:620px;
+
+height:620px;
+
+border-radius:70px;
+
+background:
+
+linear-gradient(
+
+180deg,
+
+rgba(255,255,255,.045),
+
+rgba(255,255,255,.015)
+
+);
+
+backdrop-filter:blur(36px);
+
+border:1px solid rgba(255,255,255,.05);
+
+box-shadow:
+
+0 20px 80px rgba(0,0,0,.45),
+
+inset 0 1px rgba(255,255,255,.08);
+
+opacity:.38;
+
+}
+
+/* ---------- Hero Content ---------- */
+
+.hero-inner{
+
+position:relative;
+
+z-index:10;
+
+width:100%;
+
+max-width:980px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+min-height:70vh;
+
+}
+
+/* ---------- Animation ---------- */
+
+@keyframes ambientFloat{
+
+0%{
+
+transform:
+translate(-50%,-50%)
+scale(1);
+
+}
+
+50%{
+
+transform:
+translate(-50%,-53%)
+scale(1.05);
+
+}
+
+100%{
+
+transform:
+translate(-50%,-50%)
+scale(1);
+
+}
+
+}
+/* ===================================================
+   HERO V2
+   PART 2
+   Typography + CTA + Premium Buttons
+=================================================== */
+
+/* ---------- Brand ---------- */
+
+.brand-header{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+margin-bottom:18px;
+
+}
+
+.brand-label{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:8px 18px;
+
+border-radius:999px;
+
+font-size:12px;
+
+font-weight:600;
+
+letter-spacing:6px;
+
+text-transform:uppercase;
+
+color:rgba(255,255,255,.75);
+
+background:rgba(255,255,255,.03);
+
+border:1px solid rgba(255,255,255,.06);
+
+backdrop-filter:blur(20px);
+
+}
+
+/* ---------- Title ---------- */
+
+.hero-main-title{
+
+margin:0;
+
+font-size:clamp(5rem,10vw,8rem);
+
+font-weight:800;
+
+line-height:.9;
+
+letter-spacing:-5px;
+
+color:#fff;
+
+text-wrap:balance;
+
+animation:titleFloat 7s ease-in-out infinite;
+
+}
+
+.title-highlight{
+
+background:linear-gradient(
+180deg,
+#ffffff,
+#cfd7df);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+/* ---------- Tagline ---------- */
+
+.hero-tagline{
+
+margin-top:26px;
+
+font-size:28px;
+
+font-weight:500;
+
+color:#eef2f7;
+
+letter-spacing:-.4px;
+
+}
+
+/* ---------- Description ---------- */
+
+.hero-description{
+
+max-width:720px;
+
+margin-top:22px;
+
+font-size:18px;
+
+line-height:1.9;
+
+color:#9da8b8;
+
+}
+
+/* ---------- CTA ---------- */
+
+.hero-cta-group{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:18px;
+
+margin-top:42px;
+
+flex-wrap:wrap;
+
+}
+
+/* ---------- Primary ---------- */
+
+.btn-explore{
+
+padding:16px 34px;
+
+border:none;
+
+border-radius:999px;
+
+cursor:pointer;
+
+font-size:15px;
+
+font-weight:700;
+
+color:#000;
+
+background:
+
+linear-gradient(
+180deg,
+#ffffff,
+#eceff3);
+
+box-shadow:
+
+0 15px 35px rgba(255,255,255,.12);
+
+transition:
+
+transform .35s,
+
+box-shadow .35s,
+
+background .35s;
+
+}
+
+.btn-explore:hover{
+
+transform:translateY(-4px);
+
+box-shadow:
+
+0 20px 50px rgba(255,255,255,.18);
+
+}
+
+/* ---------- Secondary ---------- */
+
+.btn-watch{
+
+padding:16px 34px;
+
+border-radius:999px;
+
+cursor:pointer;
+
+font-size:15px;
+
+font-weight:600;
+
+color:#fff;
+
+background:
+
+rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(30px);
+
+transition:
+
+transform .35s,
+
+background .35s,
+
+border-color .35s;
+
+}
+
+.btn-watch:hover{
+
+transform:translateY(-4px);
+
+background:
+
+rgba(255,255,255,.08);
+
+border-color:
+
+rgba(255,255,255,.18);
+
+}
+
+/* ---------- Floating Animation ---------- */
+
+@keyframes titleFloat{
+
+0%{
+
+transform:
+translateY(0px);
+
+}
+
+50%{
+
+transform:
+translateY(-6px);
+
+}
+
+100%{
+
+transform:
+translateY(0px);
+
+}
+
+}
+/* ===================================================
+   HERO V2
+   PART 3
+   Premium Glass + Depth + Atmosphere
+=================================================== */
+
+/* ---------- Premium Glass Reflection ---------- */
+
+.liquid-glass-panel::before{
+
+content:"";
+
+position:absolute;
+
+left:-30%;
+top:-45%;
+
+width:160%;
+height:80%;
+
+background:linear-gradient(
+110deg,
+transparent 0%,
+rgba(255,255,255,.10) 48%,
+rgba(255,255,255,.20) 50%,
+rgba(255,255,255,.10) 52%,
+transparent 100%
+);
+
+transform:rotate(-12deg);
+
+filter:blur(30px);
+
+opacity:.35;
+
+animation:glassSweep 10s linear infinite;
+
+}
+
+.liquid-glass-panel::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:inherit;
+
+background:
+
+linear-gradient(
+180deg,
+rgba(255,255,255,.08),
+transparent 28%),
+
+linear-gradient(
+0deg,
+rgba(255,255,255,.03),
+transparent 35%);
+
+pointer-events:none;
+
+}
+
+/* ---------- Background Vignette ---------- */
+
+.hero-wrapper .vignette{
+
+position:absolute;
+
+inset:0;
+
+pointer-events:none;
+
+background:radial-gradient(
+circle,
+transparent 45%,
+rgba(0,0,0,.45) 100%
+);
+
+z-index:1;
+
+}
+
+/* ---------- Mouse Glow ---------- */
+
+.cursor-glow{
+
+position:absolute;
+
+width:500px;
+
+height:500px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(
+circle,
+rgba(255,255,255,.035),
+transparent 70%
+);
+
+filter:blur(80px);
+
+pointer-events:none;
+
+mix-blend-mode:screen;
+
+opacity:.55;
+
+z-index:2;
+
+transition:
+transform .15s linear;
+
+}
+
+/* ---------- Hero Depth ---------- */
+
+.hero-inner{
+
+transform-style:preserve-3d;
+
+perspective:1200px;
+
+}
+
+.hero-main-title{
+
+transform:translateZ(80px);
+
+}
+
+.hero-tagline{
+
+transform:translateZ(50px);
+
+}
+
+.hero-description{
+
+transform:translateZ(30px);
+
+}
+
+.hero-cta-group{
+
+transform:translateZ(60px);
+
+}
+
+/* ---------- Button Shine ---------- */
+
+.btn-explore{
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.btn-explore::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:70%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.7),
+transparent
+);
+
+transform:skewX(-25deg);
+
+transition:.9s;
+
+}
+
+.btn-explore:hover::before{
+
+left:160%;
+
+}
+
+/* ---------- Glass Hover ---------- */
+
+.btn-watch:hover{
+
+backdrop-filter:blur(40px);
+
+box-shadow:
+
+0 0 40px rgba(255,255,255,.06);
+
+}
+
+/* ---------- Ambient Animation ---------- */
+
+@keyframes glassSweep{
+
+0%{
+
+transform:
+translateX(-30%)
+rotate(-12deg);
+
+}
+
+100%{
+
+transform:
+translateX(80%)
+rotate(-12deg);
+
+}
+
+}
+/* ===================================================
+   HERO V2
+   PART 4
+   Responsive + Final Polish
+=================================================== */
+
+/* ---------- Ultra Wide ---------- */
+
+@media (min-width:1600px){
+
+.hero-inner{
+
+max-width:1200px;
+
+}
+
+.hero-main-title{
+
+font-size:9rem;
+
+}
+
+.hero-description{
+
+max-width:780px;
+
+font-size:20px;
+
+}
+
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width:1200px){
+
+.hero-main-title{
+
+font-size:clamp(4.5rem,9vw,7rem);
+
+}
+
+.hero-description{
+
+max-width:640px;
+
+}
+
+.liquid-glass-panel{
+
+width:520px;
+
+height:520px;
+
+}
+
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width:992px){
+
+.hero-wrapper{
+
+padding:100px 32px;
+
+}
+
+.hero-main-title{
+
+font-size:clamp(4rem,10vw,6rem);
+
+letter-spacing:-2px;
+
+}
+
+.hero-tagline{
+
+font-size:24px;
+
+}
+
+.hero-description{
+
+font-size:17px;
+
+line-height:1.8;
+
+}
+
+.hero-cta-group{
+
+flex-direction:column;
+
+width:100%;
+
+max-width:420px;
+
+}
+
+.btn-explore,
+
+.btn-watch{
+
+width:100%;
+
+}
+
+.liquid-glass-panel{
+
+width:420px;
+
+height:420px;
+
+opacity:.28;
+
+}
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:768px){
+
+.hero-wrapper{
+
+padding:90px 24px 70px;
+
+}
+
+.hero-inner{
+
+min-height:auto;
+
+}
+
+.brand-label{
+
+letter-spacing:4px;
+
+font-size:11px;
+
+}
+
+.hero-main-title{
+
+font-size:3.3rem;
+
+line-height:1;
+
+letter-spacing:-1px;
+
+}
+
+.hero-tagline{
+
+font-size:20px;
+
+margin-top:18px;
+
+}
+
+.hero-description{
+
+font-size:15px;
+
+line-height:1.7;
+
+margin-top:18px;
+
+}
+
+.hero-cta-group{
+
+margin-top:28px;
+
+gap:14px;
+
+}
+
+.btn-explore,
+
+.btn-watch{
+
+padding:15px 26px;
+
+font-size:14px;
+
+}
+
+.liquid-glass-panel{
+
+width:320px;
+
+height:320px;
+
+opacity:.18;
+
+filter:blur(4px);
+
+}
+
+}
+
+/* ---------- Small Phones ---------- */
+
+@media (max-width:480px){
+
+.hero-wrapper{
+
+padding:80px 18px 60px;
+
+}
+
+.hero-main-title{
+
+font-size:2.7rem;
+
+}
+
+.hero-tagline{
+
+font-size:18px;
+
+}
+
+.hero-description{
+
+font-size:14px;
+
+}
+
+.brand-label{
+
+padding:7px 14px;
+
+}
+
+}
+
+/* ---------- Accessibility ---------- */
+
+button{
+
+outline:none;
+
+}
+
+button:focus-visible{
+
+outline:2px solid rgba(255,255,255,.45);
+
+outline-offset:5px;
+
+}
+
+/* ---------- Smooth Rendering ---------- */
+
+.hero-wrapper,
+
+.hero-inner,
+
+.hero-main-title,
+
+.hero-description,
+
+.btn-explore,
+
+.btn-watch{
+
+-webkit-font-smoothing:antialiased;
+
+-moz-osx-font-smoothing:grayscale;
+
+text-rendering:optimizeLegibility;
+
+}
+
+/* ---------- Selection ---------- */
+
+::selection{
+
+background:rgba(255,255,255,.18);
+
+color:#fff;
+
+}
